@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pagamento - Sgranar per Colli</title>
-    <link rel="stylesheet" href="{{ asset('css/style.css?v=1.6') }}">
+    <title>Pagamento - Pontremoli FHM</title>
+    <link rel="stylesheet" href="{{ asset('style.css?v=67') }}">
     <script src="https://js.stripe.com/v3/"></script>
 </head>
-<body class="center-items checkout-body">
+<body class="legacy-style center-items checkout-body">
 
     <div class="checkout-wrapper checkout-narrow stack-large">
         <div class="stack-mid center-text">
             <p class="checkout-kicker">Ordine {{ $order->group_code }}</p>
-            <h1>Pagamento iscrizione</h1>
+            <h1>Pagamento iscrizione Pontremoli FHM</h1>
             <p>Completa il pagamento con carta senza uscire dal sito.</p>
         </div>
 
@@ -56,11 +56,11 @@
             appearance: {
                 theme: 'stripe',
                 variables: {
-                    colorPrimary: '#e43f32',
+                    colorPrimary: '#3fa25d',
                     colorBackground: '#ffffff',
-                    colorText: '#241426',
-                    colorDanger: '#bd2f27',
-                    fontFamily: '"Barlow Condensed", sans-serif',
+                    colorText: '#241914',
+                    colorDanger: '#b3261e',
+                    fontFamily: '"Poppins", sans-serif',
                     borderRadius: '6px',
                     spacingUnit: '5px',
                 },
@@ -71,12 +71,12 @@
                         fontSize: '20px',
                     },
                     '.Input:focus': {
-                        border: '1px solid #e43f32',
-                        boxShadow: '0 0 0 1px #e43f32',
+                        border: '1px solid #3fa25d',
+                        boxShadow: '0 0 0 1px #3fa25d',
                     },
                     '.Label': {
                         fontSize: '20px',
-                        color: '#241426',
+                        color: '#241914',
                     },
                 },
             },

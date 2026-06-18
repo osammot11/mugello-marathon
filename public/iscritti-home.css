@@ -8,10 +8,20 @@
   gap: 24px;
 }
 
-.pellegrino {
-  width: auto;
-  display: block;
+.fhm-mark {
+  width: 160px;
+  min-height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   flex: 0 0 auto;
+  background: #423123;
+  color: #52e27d;
+  border-bottom: 8px solid #3fa25d;
+  border-right: 8px solid #52e27d;
+  font-size: 56px;
+  font-weight: 900;
+  line-height: 1;
 }
 
 .titolo-box {
@@ -31,4 +41,9 @@
    .iscritti-title {font-size: 80px}
    .iscritti-subtitle {font-size: 36px}
    .iscritti-paragraph {font-size: 19px;}
+   .fhm-mark {
+     width: 104px;
+     min-height: 104px;
+     font-size: 34px;
+   }
 }

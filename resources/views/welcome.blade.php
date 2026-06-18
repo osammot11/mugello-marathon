@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Iscrizione Sgranar per Colli</title>
-    <link rel="stylesheet" href="{{ asset('css/style.css?v=1.6') }}">
+    <title>Iscrizione Pontremoli FHM</title>
+    <link rel="stylesheet" href="{{ asset('style.css?v=67') }}">
 </head>
-<body class="center-items checkout-body">
+<body class="legacy-style center-items checkout-body">
 
     <div class="checkout-wrapper stack-large">
-        <h1 class="center-text">Iscrizione Sgranar per Colli</h1>
+        <h1 class="center-text">Iscrizione Pontremoli Francigena Half Marathon</h1>
 
         <form action="{{ route('checkout.store') }}" method="POST" id="marathon-form">
             @if($errors->any())
@@ -53,10 +53,10 @@
                         <div class="label-box">
                             <label>Scelta del percorso</label>
                             <select name="tickets[0][route_choice]" required>
-                                <option value="">Scelta Partenza</option>
-                                <option value="Partenza Rosa" {{ request('percorso') == 'Partenza Rosa' ? 'selected' : '' }}>Partenza Rosa - 09:30</option>
-                                <option value="Partenza Bianca" {{ request('percorso') == 'Partenza Bianca' ? 'selected' : '' }}>Partenza Bianca - 10:15</option>
-                                <option value="Partenza Gialla" {{ request('percorso') == 'Partenza Gialla' ? 'selected' : '' }}>Partenza Gialla - 11:00</option>
+                                <option value="">Scelta percorso</option>
+                                <option value="Percorso Lungo" {{ request('percorso') == 'Percorso Lungo' ? 'selected' : '' }}>Percorso Lungo - 25 km - D+ 1192</option>
+                                <option value="Percorso Medio" {{ request('percorso') == 'Percorso Medio' ? 'selected' : '' }}>Percorso Medio - 19,6 km - D+ 820</option>
+                                <option value="Percorso Corto" {{ request('percorso') == 'Percorso Corto' ? 'selected' : '' }}>Percorso Corto - 8,8 km - D+ 350</option>
                             </select>
                         </div>
 
@@ -222,7 +222,7 @@
             updateProvinces(regionSelect, true);
         }
 
-        function updateProvinces(regionSelect, setPistoiaDefault = false) {
+        function updateProvinces(regionSelect, setMassaCarraraDefault = false) {
             const block = regionSelect.closest('.ticket-block');
             const provinceSelect = block.querySelector('.province-select');
             const region = regionSelect.value;
@@ -230,7 +230,7 @@
             provinceSelect.innerHTML = '<option value="">Seleziona Provincia</option>';
             if (italyLocations[region]) {
                 italyLocations[region].sort().forEach(prov => {
-                    const isSelected = (setPistoiaDefault && prov === 'Pistoia') ? 'selected' : '';
+                    const isSelected = (setMassaCarraraDefault && prov === 'Massa-Carrara') ? 'selected' : '';
                     provinceSelect.innerHTML += `<option value="${prov}" ${isSelected}>${prov}</option>`;
                 });
             }

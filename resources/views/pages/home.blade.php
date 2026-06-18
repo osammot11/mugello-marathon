@@ -5,8 +5,8 @@
     {
         "@@context": "https://schema.org",
         "@@type": "WebSite",
-        "name": "Sgranar per Colli",
-        "url": "https://sgranarpercolli.it/",
+        "name": "Pontremoli Francigena Half Marathon",
+        "url": "https://www.pontremolifhm.it/",
         "inLanguage": "it"
     }
     </script>
@@ -15,27 +15,26 @@
     {
         "@@context": "https://schema.org",
         "@@type": "SportsEvent",
-        "name": "Sgranar per Colli 2026",
-        "startDate": "2026-06-07T09:30:00+02:00",
+        "name": "Pontremoli Francigena Half Marathon 2026",
+        "startDate": "2026-06-28",
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "eventStatus": "https://schema.org/EventScheduled",
-        "url": "https://sgranarpercolli.it/",
-        "image": "https://sgranarpercolli.it/images/2023/copertina_sito.jpg",
-        "description": "Camminata non competitiva tra le colline della Valdinievole, con partenze scaglionate e programma eventi dal 5 al 7 giugno 2026.",
+        "url": "https://www.pontremolifhm.it/",
+        "description": "Camminata podistica non competitiva sulla Via Francigena, con tre percorsi e arrivo a Pontremoli.",
         "location": {
             "@@type": "Place",
-            "name": "Parco Ox Centro Giovani",
+            "name": "Pontremoli",
             "address": {
                 "@@type": "PostalAddress",
-                "addressLocality": "Borgo a Buggiano",
+                "addressLocality": "Pontremoli",
                 "addressRegion": "Toscana",
                 "addressCountry": "IT"
             }
         },
         "organizer": {
             "@@type": "Organization",
-            "name": "Sgranar per Colli",
-            "url": "https://sgranarpercolli.it/"
+            "name": "ASD Goodbike Pontremoli",
+            "url": "https://www.pontremolifhm.it/"
         }
     }
     </script>
@@ -44,14 +43,14 @@
 @section('content')
     <div class="home-hero">
         <section class="hero-height center-text light-color center-items">
-            <h3 class="primary-color">7 giugno 2026</h3>
-            <h1 class="top-margin-large hero-title">SGRANAR PER COLLI</h1>
-            <p class="top-margin-large hero-copy">La camminata più attesa della Valdinievole torna tra colline, borghi, sapori e tre giorni di festa.</p>
-            <a href="/iscrizione" class="btn top-margin-xl mobile-fullwidth">Acquista biglietti</a>
+            <h3 class="primary-color">28 giugno 2026 · Pontremoli</h3>
+            <h1 class="top-margin-large hero-title">Francigena Half Marathon</h1>
+            <p class="top-margin-large hero-copy">Camminata podistica non competitiva sulla tappa 22 della Via Francigena, pensata per famiglie, gruppi e camminatori che vogliono godersi luoghi meravigliosi senza l'ansia del cronometro.</p>
+            <a href="/iscrizione" class="btn top-margin-xl">Iscriviti ora</a>
         </section>
 
         <section>
-            <div class="countdown" id="countdown" aria-label="Conto alla rovescia per Sgranar per Colli 2026">
+            <div class="countdown" id="countdown" aria-label="Conto alla rovescia per la Pontremoli Francigena Half Marathon 2026">
                 <div class="time-box">
                     <h2 id="days">00</h2>
                     <small>Giorni</small>
@@ -75,17 +74,17 @@
     <main>
         <section class="grid-2 intro-section">
             <div>
-                <h2>Una festa da camminare</h2>
+                <h2>La Francigena arriva in piazza.</h2>
                 <p class="top-margin-large">
-                    Sgranar per Colli porta il passo lento dentro la Valdinievole: percorsi a partenza scaglionata, soste di gusto, musica, market, laboratori e incontri nel verde di Borgo a Buggiano.
+                    La Pontremoli FHM ripercorre il tratto appenninico della Via Francigena, dalle quote di Berceto e della Cisa fino all'arrivo in Piazza della Repubblica.
                 </p>
                 <p class="top-margin-large">
-                    Dal 5 al 7 giugno il Parco Ox diventa il cuore del programma, con area food & beverage aperta nelle serate e la camminata in calendario domenica 7 giugno.
+                    Mulattiere, crinali, boschi, torrenti, ponti medievali e borghi storici accompagnano una giornata costruita per camminare, stare insieme e vivere il territorio.
                 </p>
             </div>
             <div class="card">
                 <div class="hero-top">
-                    <img src="/images/sgranar/asino-rosso.svg" alt="Asino rosso Sgranar per Colli" class="pellegrino" id="pellegrino">
+
 
                     <div class="titolo-box center-text" id="titoloBox">
                         <div class="numero iscritti-title">{{ $totalIscritti }}</div>
@@ -93,74 +92,74 @@
                     </div>
                 </div>
                 <p class="iscritti-paragraph top-margin-large center-text">
-                    Le colline rendono meglio quando si cammina insieme. Se non lo hai già fatto, <a class="main-text-color" href="/iscrizione">iscriviti</a>.
+                    Le iscrizioni chiudono al raggiungimento dei 1000 partecipanti. Se vuoi esserci, <a class="main-text-color" href="/iscrizione">riserva il tuo posto</a>.
                 </p>
             </div>
         </section>
 
         <section id="percorsi">
-            <h2 class="center-text">Scegli la tua partenza</h2>
+            <h2 class="center-text">Tre percorsi, un arrivo</h2>
             <div class="grid-3 top-margin-xl">
                 <div class="card route-card stack-mid">
-                    <span class="route-badge route-rosa">09:30</span>
-                    <h3>Partenza Rosa</h3>
-                    <p>La prima onda della camminata, pensata per chi vuole partire presto e godersi il programma con calma.</p>
-                    <a href="/iscrizione?percorso=Partenza%20Rosa" class="btn mobile-fullwidth">Iscriviti</a>
+                    <span class="route-badge route-lungo">25 km · D+ 1192</span>
+                    <h3>Percorso Lungo</h3>
+                    <p>Partenza da Casa Cantoniera Tugo - Berceto: il tracciato completo per attraversare la tappa 22 fino a Pontremoli.</p>
+                    <a href="/iscrizione?percorso=Percorso%20Lungo" class="btn-3 mobile-fullwidth">Iscriviti</a>
                 </div>
 
                 <div class="card route-card stack-mid">
-                    <span class="route-badge route-bianca">10:15</span>
-                    <h3>Partenza Bianca</h3>
-                    <p>Una fascia centrale per vivere il percorso con ritmo disteso, soste e atmosfera di gruppo.</p>
-                    <a href="/iscrizione?percorso=Partenza%20Bianca" class="btn mobile-fullwidth">Iscriviti</a>
+                    <span class="route-badge route-medio">19,6 km · D+ 820</span>
+                    <h3>Percorso Medio</h3>
+                    <p>Partenza dal Passo della Cisa, porta della Via Francigena, tra sentieri, ristori e frazioni della Lunigiana.</p>
+                    <a href="/iscrizione?percorso=Percorso%20Medio" class="btn-3 mobile-fullwidth">Iscriviti</a>
                 </div>
 
                 <div class="card route-card stack-mid">
-                    <span class="route-badge route-gialla">11:00</span>
-                    <h3>Partenza Gialla</h3>
-                    <p>L’ultima partenza della mattina, ideale per chi vuole arrivare nel pieno della giornata al Parco Ox.</p>
-                    <a href="/iscrizione?percorso=Partenza%20Gialla" class="btn mobile-fullwidth">Iscriviti</a>
+                    <span class="route-badge route-corto">8,8 km · D+ 350</span>
+                    <h3>Percorso Corto</h3>
+                    <p>Partenza da Casalina: formato accessibile per famiglie e camminatori che vogliono vivere l'arrivo in città.</p>
+                    <a href="/iscrizione?percorso=Percorso%20Corto" class="btn-3 mobile-fullwidth">Iscriviti</a>
                 </div>
             </div>
         </section>
 
-        <section class="sgranar-band">
+        <section class="fhm-band">
             <div>
-                <h2>5-6-7 giugno 2026</h2>
+                <h2>Natura, cammino e accoglienza</h2>
                 <p class="top-margin-large">
-                    Tre giorni di appuntamenti: area relax, market, info point, libri, laboratori, degustazioni, land art e food & beverage nelle serate.
+                    La quota comprende il servizio bus navetta verso il luogo di partenza scelto. Ritrovo e partenze navetta sono previsti presso il giardino del Teatro La Rosa.
                 </p>
             </div>
-            <a href="/iscrizione" class="btn btn-2 top-margin-large mobile-fullwidth">Biglietti camminata</a>
+            <a href="/regolamento" class="btn btn-2 top-margin-large mobile-fullwidth">Leggi il regolamento</a>
         </section>
 
         <section id="programma">
-            <h2 class="center-text">Programma eventi</h2>
+            <h2 class="center-text">Programma manifestazione</h2>
             <div class="grid-3 top-margin-xl">
                 <div class="card program-card">
-                    <h3>5 giugno</h3>
+                    <h3>Percorso Lungo</h3>
                     <ul class="program-list">
-                        <li><strong>17:00</strong> Apertura evento, market e area food.</li>
-                        <li><strong>18:00</strong> Incontri e presentazioni.</li>
-                        <li><strong>22:00</strong> Musica dal vivo e DJ set.</li>
+                        <li><strong>06:00</strong> Ritrovo per Casa Cantoniera Tugo - Berceto.</li>
+                        <li><strong>06:30</strong> Partenza bus navetta.</li>
+                        <li><strong>07:30</strong> Inizio camminata.</li>
                     </ul>
                 </div>
 
                 <div class="card program-card">
-                    <h3>6 giugno</h3>
+                    <h3>Percorso Medio</h3>
                     <ul class="program-list">
-                        <li><strong>17:00</strong> Market, laboratori e programma culturale.</li>
-                        <li><strong>18:30</strong> Rundagiata per Colli.</li>
-                        <li><strong>22:00</strong> Concerti e DJ set.</li>
+                        <li><strong>07:00</strong> Ritrovo per Passo della Cisa.</li>
+                        <li><strong>07:40</strong> Partenza bus navetta.</li>
+                        <li><strong>08:30</strong> Inizio camminata.</li>
                     </ul>
                 </div>
 
                 <div class="card program-card">
-                    <h3>7 giugno</h3>
+                    <h3>Percorso Corto</h3>
                     <ul class="program-list">
-                        <li><strong>08:30</strong> Bike per Colli.</li>
-                        <li><strong>09:30 / 10:15 / 11:00</strong> Partenze Sgranar.</li>
-                        <li><strong>13:00</strong> Festa, food e musica fino a sera.</li>
+                        <li><strong>09:00</strong> Ritrovo per Casalina.</li>
+                        <li><strong>09:45</strong> Partenza bus navetta.</li>
+                        <li><strong>10:30</strong> Inizio camminata.</li>
                     </ul>
                 </div>
             </div>
@@ -168,10 +167,10 @@
 
         <section>
             <div class="grid-2 top-margin-xl visual-section">
-                <img src="/images/sgranar/copertina-sito.jpg" alt="Panorama collinare di Sgranar per Colli" loading="lazy" decoding="async">
+                <img src="/images/francigena/salto.jpg" alt="Camminatori sui sentieri della Via Francigena verso Pontremoli" loading="lazy" decoding="async">
                 <div>
-                    <h2>Valdinievole a passo lento</h2>
-                    <p class="top-margin-large">Un progetto popolare, colorato e conviviale: si parte per camminare, si resta per incontrarsi.</p>
+                    <h2>Un weekend a Pontremoli</h2>
+                    <p class="top-margin-large">L'evento diventa anche occasione per vivere la città, il Castello del Piagnaro, le attività con Sigeric e l'accoglienza della Lunigiana.</p>
                     <a href="/iscrizione" class="btn top-margin-xl mobile-fullwidth">Partecipa</a>
                 </div>
             </div>
@@ -183,31 +182,31 @@
             <div class="faq-accordion top-margin-xl">
                 <div class="faq-item">
                     <button class="faq-question" aria-expanded="false">
-                        <span>Quando si svolge Sgranar per Colli 2026?</span>
+                        <span>Quando si svolge la Pontremoli FHM 2026?</span>
                         <span class="faq-icon">+</span>
                     </button>
                     <div class="faq-answer">
-                        <p class="top-margin-large">La camminata si svolge domenica 7 giugno 2026, dentro un programma eventi attivo dal 5 al 7 giugno.</p>
+                        <p class="top-margin-large">La manifestazione si svolge domenica 28 giugno 2026, con arrivo a Pontremoli.</p>
                     </div>
                 </div>
 
                 <div class="faq-item">
                     <button class="faq-question" aria-expanded="false">
-                        <span>Quali partenze posso scegliere?</span>
+                        <span>Quali percorsi posso scegliere?</span>
                         <span class="faq-icon">+</span>
                     </button>
                     <div class="faq-answer">
-                        <p class="top-margin-large">Sono disponibili tre fasce: Partenza Rosa alle 09:30, Partenza Bianca alle 10:15 e Partenza Gialla alle 11:00.</p>
+                        <p class="top-margin-large">Sono disponibili Percorso Lungo da 25 km, Percorso Medio da 19,6 km e Percorso Corto da 8,8 km.</p>
                     </div>
                 </div>
 
                 <div class="faq-item">
                     <button class="faq-question" aria-expanded="false">
-                        <span>Dove si trova il cuore dell’evento?</span>
+                        <span>La navetta è compresa?</span>
                         <span class="faq-icon">+</span>
                     </button>
                     <div class="faq-answer">
-                        <p class="top-margin-large">Il programma fa riferimento al Parco Ox Centro Giovani, a Borgo a Buggiano in provincia di Pistoia.</p>
+                        <p class="top-margin-large">Sì, la quota comprende il servizio bus navetta verso il luogo di partenza del percorso scelto, previa indicazione in fase di iscrizione.</p>
                     </div>
                 </div>
 
@@ -217,7 +216,7 @@
                         <span class="faq-icon">+</span>
                     </button>
                     <div class="faq-answer">
-                        <p class="top-margin-large">Puoi acquistare il tuo biglietto online dalla pagina <a href="/iscrizione" class="hyperlink">Iscrizione</a>.</p>
+                        <p class="top-margin-large">Puoi completare la tua iscrizione dalla pagina <a href="/iscrizione" class="hyperlink">Iscrizione</a>.</p>
                     </div>
                 </div>
             </div>
@@ -226,24 +225,6 @@
 @endsection
 
 @push('scripts')
-    <script src="/homepage-countdown.js?v=2.0"></script>
-    <script>
-        const pellegrino = document.getElementById('pellegrino');
-        const titoloBox = document.getElementById('titoloBox');
-
-        function syncPellegrinoHeight() {
-            if (!pellegrino || !titoloBox) return;
-            const h = titoloBox.getBoundingClientRect().height;
-            pellegrino.style.height = `${h}px`;
-        }
-
-        syncPellegrinoHeight();
-
-        const ro = new ResizeObserver(syncPellegrinoHeight);
-        ro.observe(titoloBox);
-
-        window.addEventListener('load', syncPellegrinoHeight);
-        window.addEventListener('resize', syncPellegrinoHeight);
-    </script>
+    <script src="/homepage-countdown.js?v=3.0"></script>
     <script src="/accordion.js"></script>
 @endpush

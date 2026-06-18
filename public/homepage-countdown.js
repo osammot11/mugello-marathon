@@ -1,24 +1,15 @@
-function getNextSgranarDate() {
-    const now = new Date();
-    let year = now.getFullYear();
-
-    const target = new Date(year, 5, 7, 9, 30, 0);
-
-    if (now > target) {
-      year++;
-    }
-
-    return new Date(year, 5, 7, 9, 30, 0);
+function getNextEventDate() {
+    return new Date(2026, 5, 28, 7, 30, 0);
   }
 
-  const targetDate = getNextSgranarDate();
+  const targetDate = getNextEventDate();
 
   function updateCountdown() {
     const now = new Date();
     const diff = targetDate - now;
 
     if (diff <= 0) {
-      document.getElementById("countdown").innerHTML = "Sgranar per Colli è iniziato!";
+      document.getElementById("countdown").innerHTML = "La Pontremoli FHM è iniziata!";
       return;
     }
 
