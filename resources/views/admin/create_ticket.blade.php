@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Crea Biglietto Manuale - Pontremoli FHM</title>
+    <title>Crea Biglietto Manuale - Maratona Mugello</title>
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-gray-100 p-6">
@@ -60,9 +60,8 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
                     <select name="route_choice" required class="border p-2 rounded">
                         <option value="">-- Scelta percorso --</option>
-                        <option value="Percorso Lungo" {{ old('route_choice') == 'Percorso Lungo' ? 'selected' : '' }}>Percorso Lungo - 25 km - D+ 1192</option>
-                        <option value="Percorso Medio" {{ old('route_choice') == 'Percorso Medio' ? 'selected' : '' }}>Percorso Medio - 19,6 km - D+ 820</option>
-                        <option value="Percorso Corto" {{ old('route_choice') == 'Percorso Corto' ? 'selected' : '' }}>Percorso Corto - 8,8 km - D+ 350</option>
+                        <option value="Maratona" {{ old('route_choice') == 'Maratona' ? 'selected' : '' }}>Maratona - 42,195 km</option>
+                        <option value="Mezza Maratona" {{ old('route_choice') == 'Mezza Maratona' ? 'selected' : '' }}>Mezza Mugello Marathon - 21,097 km</option>
                     </select>
 
                     <select name="tshirt_size" required class="border p-2 rounded">

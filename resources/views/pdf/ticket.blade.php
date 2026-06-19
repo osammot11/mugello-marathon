@@ -8,7 +8,7 @@
         .ticket-container { padding: 20px; margin: 20px auto; max-width: 600px; text-align: center; }
         .header { font-size: 32px; font-weight: bold; text-transform: uppercase; }
         .details { margin: 20px 0; text-align: left; line-height: 1.6; font-size: 18px; }
-        .ticket-code { box-sizing: border-box; width: 100%; font-size: 24px; padding: 40px 0px; border: 1px solid #423123; display: inline-block; margin-top: 15px; background-color: #52e27d }
+        .ticket-code { box-sizing: border-box; width: 100%; font-size: 24px; padding: 40px 0px; border: 1px solid #302821; display: inline-block; margin-top: 15px; background-color: #f1b44c }
         .small-p {font-size: 13px; color: #5f5f5f; line-height: 1.6;}
         .center-text {text-align: center;}
    </style>
@@ -16,9 +16,9 @@
 <body>
     <div class="ticket-container">
         <div class="header">
-            PONTREMOLI FHM 2026
+            MARATONA DEL MUGELLO 2026
         </div>
-        <p class="center-text">28 GIUGNO 2026 - PONTREMOLI</p>
+        <p class="center-text">27 SETTEMBRE 2026 - BORGO SAN LORENZO</p>
         <div class="details">
             <p><strong>Partecipante:</strong> {{ $ticket->first_name }} {{ $ticket->last_name }}</p>
             <p><strong>Percorso:</strong> {{ $ticket->route_choice }}</p>
@@ -27,7 +27,7 @@
             <p><strong>Navetta:</strong> {{ $ticket->shuttle_needed }}</p>
             <p class="small-p">Legenda per i campi "Celiachia" e "Navetta":<br>0 = NO<br>1 = SÌ</p>
             <p><strong>Importo pagato:</strong> {{ $ticket->price_paid }}€</p>
-            <p class="small-p">Il biglietto funge da ricevuta di pagamento elettronico dell’importo sopra indicato. Nel caso si necessiti di fattura fiscale nominativa, preghiamo di contattare via mail l’indirizzo iscrizioni@pontremolifhm.it inserendo nell’oggetto il codice biglietto e il tipo di richiesta.</p>
+            <p class="small-p">Il biglietto funge da ricevuta di pagamento elettronico dell’importo sopra indicato. Nel caso si necessiti di fattura fiscale nominativa, preghiamo di contattare via mail l’indirizzo maratonamugello@gmail.com inserendo nell’oggetto il codice biglietto e il tipo di richiesta.</p>
         </div>
         <div class="ticket-code">
             <p>CODICE BIGLIETTO</p>

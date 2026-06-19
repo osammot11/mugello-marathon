@@ -1,17 +1,17 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
 :root {
-    --primary: #3fa25d;
-    --primary-hover: #2d7f47;
-    --primary-soft: #52e27d;
+    --primary: #c64735;
+    --primary-hover: #9f3329;
+    --primary-soft: #f1b44c;
 
-    --bg-main: #241914;
-    --bg-secondary: #423123;
-    --bg-card: #ffffff;
-    --bg-alt: #52e27d;
+    --bg-main: #302821;
+    --bg-secondary: #476a45;
+    --bg-card: #fffaf0;
+    --bg-alt: #f1b44c;
 
-    --text-main: #241914;
-    --text-secondary: #2f231b;
-    --text-muted: #695b50;
+    --text-main: #302821;
+    --text-secondary: #211b17;
+    --text-muted: #706357;
     --text-disabled: #8c8c8c;
     --text-white: #ffffff;
 
@@ -296,9 +296,9 @@ section {
     background:
         linear-gradient(
             90deg,
-            rgba(66, 49, 35, 0.9) 0%,
-            rgba(66, 49, 35, 0.72) 42%,
-            rgba(36, 25, 20, 0.35) 100%
+            rgba(33, 27, 23, 0.92) 0%,
+            rgba(71, 106, 69, 0.72) 45%,
+            rgba(198, 71, 53, 0.28) 100%
         ),
         url(images/francigena/hero-1.jpg);
     background-size: cover;
@@ -362,7 +362,7 @@ section {
     background-color: var(--bg-card);
     color: var(--text-main);
     padding: 45px;
-    box-shadow: 8px 8px 0 rgba(63, 162, 93, 0.26);
+    box-shadow: 8px 8px 0 rgba(198, 71, 53, 0.22);
 }
 
 .card-2 {
@@ -374,7 +374,7 @@ section {
     box-shadow:
         0 4px 6px rgba(0, 0, 0, 0.03),
         0 10px 20px rgba(0, 0, 0, 0.05);
-    background-color: #fff8bf;
+    background-color: #fff4cf;
     padding: 45px;
 }
 
@@ -720,7 +720,7 @@ section {
 }
 
 .faq-question:hover {
-    background: #fff8bf;
+    background: #fff4cf;
 }
 
 .faq-question:focus-visible {
@@ -833,7 +833,7 @@ section {
 
     .home-hero {
         background:
-            linear-gradient(rgba(66, 49, 35, 0.78), rgba(36, 25, 20, 0.88)),
+            linear-gradient(rgba(33, 27, 23, 0.82), rgba(71, 106, 69, 0.88)),
             url(images/francigena/hero-1-mobile.jpg);
         background-position: center top;
     }
@@ -951,18 +951,18 @@ section {
 
 /* Navbar */
 :root {
-    --primary: #3fa25d;
-    --primary-hover: #2d7f47;
-    --primary-soft: #52e27d;
+    --primary: #c64735;
+    --primary-hover: #9f3329;
+    --primary-soft: #f1b44c;
 
-    --bg-main: #241914;
-    --bg-secondary: #423123;
-    --bg-card: #ffffff;
-    --bg-alt: #52e27d;
+    --bg-main: #302821;
+    --bg-secondary: #476a45;
+    --bg-card: #fffaf0;
+    --bg-alt: #f1b44c;
 
-    --text-main: #241914;
-    --text-secondary: #2f231b;
-    --text-muted: #695b50;
+    --text-main: #302821;
+    --text-secondary: #211b17;
+    --text-muted: #706357;
     --text-disabled: #8c8c8c;
     --text-white: #ffffff;
 
@@ -1082,18 +1082,18 @@ section {
 
 /* Legacy standalone pages */
 :root {
-    --primary: #3fa25d;
-    --primary-hover: #2d7f47;
-    --primary-soft: #52e27d;
+    --primary: #c64735;
+    --primary-hover: #9f3329;
+    --primary-soft: #f1b44c;
 
-    --bg-main: #241914;
-    --bg-secondary: #423123;
-    --bg-card: #ffffff;
-    --bg-alt: #52e27d;
+    --bg-main: #302821;
+    --bg-secondary: #476a45;
+    --bg-card: #fffaf0;
+    --bg-alt: #f1b44c;
 
-    --text-main: #241914;
-    --text-secondary: #2f231b;
-    --text-muted: #695b50;
+    --text-main: #302821;
+    --text-secondary: #211b17;
+    --text-muted: #706357;
     --text-disabled: #8c8c8c;
     --text-white: #ffffff;
 
@@ -1508,7 +1508,7 @@ body:where(.legacy-style.checkout-body),
 :where(body.legacy-style) .checkout-summary {
     padding: 1.5rem;
     border-radius: var(--radius-small);
-    background-color: #fff8bf;
+    background-color: #fff4cf;
 }
 :where(body.legacy-style) .checkout-summary-row {
     display: flex;
@@ -1533,7 +1533,7 @@ body:where(.legacy-style.checkout-body),
 :where(body.legacy-style) .payment-message {
     padding: 1rem;
     border-radius: var(--radius-small);
-    background-color: #fff8bf;
+    background-color: #fff4cf;
     color: var(--primary-hover);
     font-weight: 500;
 }
@@ -1544,7 +1544,7 @@ body:where(.legacy-style.checkout-body),
 :where(body.legacy-style) .box-associazione {
     padding: 1.5rem;
     border-radius: var(--radius-small);
-    background-color: #fff8bf;
+    background-color: #fff4cf;
     border: solid 1px var(--border-light);
 }
 :where(body.legacy-style) .label-box {

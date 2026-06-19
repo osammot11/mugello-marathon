@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pagamento - Pontremoli FHM</title>
+    <title>Pagamento - Maratona del Mugello</title>
     <link rel="stylesheet" href="{{ asset('style.css?v=67') }}">
     <script src="https://js.stripe.com/v3/"></script>
 </head>
@@ -12,7 +12,7 @@
     <div class="checkout-wrapper checkout-narrow stack-large">
         <div class="stack-mid center-text">
             <p class="checkout-kicker">Ordine {{ $order->group_code }}</p>
-            <h1>Pagamento iscrizione Pontremoli FHM</h1>
+            <h1>Pagamento iscrizione Maratona del Mugello</h1>
             <p>Completa il pagamento con carta senza uscire dal sito.</p>
         </div>
 
@@ -56,9 +56,9 @@
             appearance: {
                 theme: 'stripe',
                 variables: {
-                    colorPrimary: '#3fa25d',
+                    colorPrimary: '#c64735',
                     colorBackground: '#ffffff',
-                    colorText: '#241914',
+                    colorText: '#302821',
                     colorDanger: '#b3261e',
                     fontFamily: '"Poppins", sans-serif',
                     borderRadius: '6px',
@@ -71,12 +71,12 @@
                         fontSize: '20px',
                     },
                     '.Input:focus': {
-                        border: '1px solid #3fa25d',
-                        boxShadow: '0 0 0 1px #3fa25d',
+                        border: '1px solid #c64735',
+                        boxShadow: '0 0 0 1px #c64735',
                     },
                     '.Label': {
                         fontSize: '20px',
-                        color: '#241914',
+                        color: '#302821',
                     },
                 },
             },

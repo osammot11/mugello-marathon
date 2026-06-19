@@ -1,5 +1,5 @@
 function getNextEventDate() {
-    return new Date(2026, 5, 28, 7, 30, 0);
+    return new Date(2026, 8, 27, 9, 15, 0);
   }
 
   const targetDate = getNextEventDate();
@@ -9,7 +9,7 @@ function getNextEventDate() {
     const diff = targetDate - now;
 
     if (diff <= 0) {
-      document.getElementById("countdown").innerHTML = "La Pontremoli FHM è iniziata!";
+      document.getElementById("countdown").innerHTML = "La Maratona del Mugello è iniziata!";
       return;
     }
 

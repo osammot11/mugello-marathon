@@ -4,7 +4,7 @@
     <main>
         <section>
             <h1>Regolamento</h1>
-            <p class="top-margin-large">La Pontremoli Francigena Half Marathon è una camminata podistica non competitiva. L’iscrizione comporta l’accettazione delle indicazioni organizzative comunicate prima e durante l’evento.</p>
+            <p class="top-margin-large">La Maratona del Mugello comprende la distanza di maratona e la Mezza Mugello Marathon. L’iscrizione comporta l’accettazione delle indicazioni organizzative comunicate prima e durante l’evento.</p>
         </section>
 
         <section class="grid-2">
@@ -14,7 +14,7 @@
             </div>
             <div class="card">
                 <h2>Percorsi</h2>
-                <p class="top-margin-large">La manifestazione prevede tre scelte: Percorso Lungo da 25 km, Percorso Medio da 19,6 km e Percorso Corto da 8,8 km. Dettagli e orari possono essere aggiornati dallo staff per esigenze organizzative.</p>
+                <p class="top-margin-large">La manifestazione prevede due scelte: Maratona da 42,195 km e Mezza Maratona da 21,097 km, con partenza e arrivo in Piazza Dante a Borgo San Lorenzo.</p>
             </div>
             <div class="card">
                 <h2>Responsabilità</h2>
@@ -22,7 +22,7 @@
             </div>
             <div class="card">
                 <h2>Biglietti</h2>
-                <p class="top-margin-large">Il biglietto è personale. Per richieste amministrative o fatture scrivi a <a class="hyperlink" href="mailto:iscrizioni@pontremolifhm.it">iscrizioni@pontremolifhm.it</a>.</p>
+                <p class="top-margin-large">Il biglietto è personale. Per richieste amministrative o fatture scrivi a <a class="hyperlink" href="mailto:maratonamugello@gmail.com">maratonamugello@gmail.com</a>.</p>
             </div>
         </section>
     </main>

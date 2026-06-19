@@ -10,7 +10,7 @@
     </div>
 
     <div class="logo">
-        <h5 style="color: white;">PONTREMOLI FHM</h5>
+        <h5 style="color: white;">MARATONA MUGELLO</h5>
     </div>
 </nav>
 
@@ -25,7 +25,7 @@
     <a class="hamburger-menu-link" href="/">Homepage</a>
     <a class="hamburger-menu-link" href="/iscrizione">Iscrizione</a>
     <a class="hamburger-menu-link" href="/#programma">Programma</a>
-    <a class="hamburger-menu-link" href="/#percorsi">Percorsi</a>
+    <a class="hamburger-menu-link" href="/#percorsi">Gare</a>
     <a class="hamburger-menu-link" href="/regolamento">Regolamento</a>
     <a class="hamburger-menu-link" href="/contattaci">Contattaci</a>
     <a class="hamburger-menu-link" href="/partnership">Partnership</a>

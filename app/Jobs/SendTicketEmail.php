@@ -30,9 +30,9 @@ class SendTicketEmail implements ShouldQueue
 
         $htmlContent = "
             <h2>Ciao {$this->ticket->first_name}, iscrizione confermata!</h2>
-            <p>La tua partecipazione alla Pontremoli Francigena Half Marathon è ufficiale.</p>
+            <p>La tua partecipazione alla Maratona del Mugello è ufficiale.</p>
             <p>Puoi accedere alla tua area riservata per scaricare il tuo biglietto nominale in PDF in qualsiasi momento:</p>
-            <p><a href='{$thankYouLink}' style='padding: 10px 20px; background-color: #3fa25d; color: white; text-decoration: none; border-radius: 5px; display: inline-block; margin-top: 10px;'>Scarica il tuo Biglietto</a></p>
+            <p><a href='{$thankYouLink}' style='padding: 10px 20px; background-color: #c64735; color: white; text-decoration: none; border-radius: 5px; display: inline-block; margin-top: 10px;'>Scarica il tuo Biglietto</a></p>
             <p>A presto!</p>
 
             <p>Se non riesci ad aprire il biglietto, copia e incolla nel browser questo link:</p>
@@ -62,7 +62,7 @@ class SendTicketEmail implements ShouldQueue
                         $this->ticket->last_name,
                 ],
             ],
-            "subject" => "Iscrizione Confermata - Pontremoli FHM",
+            "subject" => "Iscrizione Confermata - Maratona del Mugello",
             "htmlContent" => $htmlContent,
         ]);
 

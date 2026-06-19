@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Iscrizione Pontremoli FHM</title>
+    <title>Iscrizione Maratona del Mugello</title>
     <link rel="stylesheet" href="{{ asset('style.css?v=67') }}">
 </head>
 <body class="legacy-style center-items checkout-body">
 
     <div class="checkout-wrapper stack-large">
-        <h1 class="center-text">Iscrizione Pontremoli Francigena Half Marathon</h1>
+        <h1 class="center-text">Iscrizione Maratona del Mugello</h1>
 
         <form action="{{ route('checkout.store') }}" method="POST" id="marathon-form">
             @if($errors->any())
@@ -51,12 +51,11 @@
                         </div>
 
                         <div class="label-box">
-                            <label>Scelta del percorso</label>
+                            <label>Scelta gara</label>
                             <select name="tickets[0][route_choice]" required>
-                                <option value="">Scelta percorso</option>
-                                <option value="Percorso Lungo" {{ request('percorso') == 'Percorso Lungo' ? 'selected' : '' }}>Percorso Lungo - 25 km - D+ 1192</option>
-                                <option value="Percorso Medio" {{ request('percorso') == 'Percorso Medio' ? 'selected' : '' }}>Percorso Medio - 19,6 km - D+ 820</option>
-                                <option value="Percorso Corto" {{ request('percorso') == 'Percorso Corto' ? 'selected' : '' }}>Percorso Corto - 8,8 km - D+ 350</option>
+                                <option value="">Scelta gara</option>
+                                <option value="Maratona" {{ request('percorso') == 'Maratona' ? 'selected' : '' }}>Maratona - 42,195 km</option>
+                                <option value="Mezza Maratona" {{ request('percorso') == 'Mezza Maratona' ? 'selected' : '' }}>Mezza Mugello Marathon - 21,097 km</option>
                             </select>
                         </div>
 
